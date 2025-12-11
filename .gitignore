@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+venv/
+.env
+local.env
+santa.db
+.DS_Store
+
